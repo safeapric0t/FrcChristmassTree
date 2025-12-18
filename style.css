@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  overflow-x: hidden;
+}
+
+.bg {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at top, #1aff8c44, transparent 60%),
+    linear-gradient(135deg, #020024, #0a3d62, #145374);
+  z-index: -1;
+}
+
+h1 {
+  text-align: center;
+  margin: 20px 0;
+  text-shadow: 0 0 15px #1aff8c;
+}
+
+.layout {
+  display: flex;
+  gap: 40px;
+  padding: 30px;
+  justify-content: center;
+}
+
+.panel {
+  width: 320px;
+  background: linear-gradient(160deg, #000c, #001f);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 0 25px #000;
+}
+
+.panel h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.panel input,
+.panel button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+.panel button {
+  background: linear-gradient(135deg, #1aff8c, #00bcd4);
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.panel button:hover {
+  filter: brightness(1.1);
+}
+
+.preview {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.1);
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.tree-area {
+  position: relative;
+}
+
+.tree {
+  width: 450px;
+  filter: drop-shadow(0 0 30px #1aff8c66);
+}
+
+.ornament {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff, #ffd700);
+  color: black;
+  text-align: center;
+  font-size: 11px;
+  cursor: grab;
+  box-shadow: 0 0 20px gold;
+  user-select: none;
+}
+
+.ornament img {
+  width: 34px;
+  margin-top: 4px;
+}
+.ornament {
+  position: absolute;
+  min-width: 90px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #00e5ff, #1aff8c);
+  color: #002;
+  text-align: center;
+  font-weight: bold;
+  font-size: 12px;
+  cursor: grab;
+  box-shadow: 0 0 18px #1aff8caa;
+  user-select: none;
+}
+
+.ornament .num {
+  font-size: 18px;
+  line-height: 1.1;
+}
+
+.ornament .name {
+  font-size: 11px;
+  opacity: 0.9;
+}
+.panel button {
+  margin-top: 14px;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+

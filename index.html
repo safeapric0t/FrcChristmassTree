@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>FRC Christmas Tree</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg"></div>
+
+<h1>🎄 FRC Christmas Tree</h1>
+
+<div class="layout">
+  <div class="panel">
+    <h2>Takım Ekle</h2>
+
+    <input id="teamInput" type="number" placeholder="Takım numarası (örn: 6038)">
+    <button onclick="fetchTeam()">Takımı Getir</button>
+
+    <div id="teamPreview" class="preview hidden"></div>
+    <button onclick="addTeam()">Ağaca Ekle</button>
+  </div>
+
+  <div class="tree-area">
+    <img src="tree.png" class="tree">
+    <div id="treeLayer"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
